@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ملخص النقش البارز التذكاري - حلا مقبل</title>
+<style>
+  @import url('https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cairo:wght@400;600;700&display=swap');
+
+  @page {
+    size: A4;
+    margin: 2cm;
+  }
+
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+
+  body {
+    font-family: 'Amiri', 'Cairo', 'Traditional Arabic', serif;
+    background: #f5f5f5;
+    color: #1a1a1a;
+    line-height: 2;
+    font-size: 16px;
+  }
+
+  .page {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 20px auto;
+    background: white;
+    padding: 50px 60px;
+    box-shadow: 0 2px 20px rgba(0,0,0,0.1);
+  }
+
+  /* --- صفحة الغلاف --- */
+  .cover-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    min-height: 297mm;
+    padding: 40px 60px;
+  }
+
+  .university-header {
+    margin-bottom: 20px;
+  }
+
+  .university-logo {
+    width: 130px;
+    height: 130px;
+    border-radius: 50%;
+    background: linear-gradient(135deg, #1a3a5c, #2a5f8f);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 0 auto 15px;
+    border: 4px solid #c8a84e;
+  }
+
+  .university-logo svg {
+    width: 80px;
+    height: 80px;
+  }
+
+  .university-name-ar {
+    font-family: 'Cairo', sans-serif;
+    font-size: 28px;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin-bottom: 2px;
+  }
+
+  .university-name-en {
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    color: #555;
+    letter-spacing: 2px;
+    margin-bottom: 5px;
+  }
+
+  .faculty-name {
+    font-family: 'Cairo', sans-serif;
+    font-size: 18px;
+    color: #2a5f8f;
+    margin-bottom: 30px;
+  }
+
+  .cover-divider {
+    width: 60%;
+    height: 3px;
+    background: linear-gradient(to left, transparent, #c8a84e, #1a3a5c, #c8a84e, transparent);
+    margin: 25px auto;
+  }
+
+  .cover-title-label {
+    font-family: 'Cairo', sans-serif;
+    font-size: 18px;
+    color: #666;
+    margin-bottom: 10px;
+  }
+
+  .cover-title {
+    font-family: 'Cairo', sans-serif;
+    font-size: 32px;
+    font-weight: 700;
+    color: #1a3a5c;
+    margin-bottom: 8px;
+  }
+
+  .cover-subtitle {
+    font-family: 'Cairo', sans-serif;
+    font-size: 22px;
+    color: #2a5f8f;
+    margin-bottom: 10px;
+  }
+
+  .book-info {
+    font-family: 'Amiri', serif;
+    font-size: 17px;
+    color: #444;
+    margin-bottom: 5px;
+  }
+
+  .student-info-box {
+    background: #f8f6f0;
+    border: 2px solid #c8a84e;
+    border-radius: 12px;
+    padding: 25px 40px;
+    margin-top: 35px;
+    min-width: 350px;
+  }
+
+  .student-info-box table {
+    width: 100%;
+    border-collapse: collapse;
+  }
+
+  .student-info-box td {
+    font-family: 'Cairo', sans-serif;
+    font-size: 16px;
+    padding: 8px 5px;
+    color: #333;
+  }
+
+  .student-info-box td:first-child {
+    font-weight: 700;
+    color: #1a3a5c;
+    width: 140px;
+  }
+
+  .cover-year {
+    font-family: 'Cairo', sans-serif;
+    font-size: 18px;
+    color: #1a3a5c;
+    margin-top: 30px;
+    padding: 8px 30px;
+    border: 2px solid #1a3a5c;
+    border-radius: 8px;
+  }
+
+  /* --- صفحات المحتوى --- */
+  .content-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 3px solid #1a3a5c;
+    padding-bottom: 12px;
+    margin-bottom: 30px;
+  }
+
+  .content-header-right {
+    font-family: 'Cairo', sans-serif;
+    font-size: 13px;
+    color: #1a3a5c;
+    font-weight: 700;
+  }
+
+  .content-header-left {
+    font-family: 'Cairo', sans-serif;
+    font-size: 13px;
+    color: #888;
+  }
+
+  h1 {
+    font-family: 'Cairo', sans-serif;
+    font-size: 24px;
+    color: #1a3a5c;
+    margin-bottom: 25px;
+    padding-bottom: 10px;
+    border-bottom: 2px solid #e8e0d0;
+  }
+
+  h2 {
+    font-family: 'Cairo', sans-serif;
+    font-size: 19px;
+    color: #2a5f8f;
+    margin-top: 28px;
+    margin-bottom: 12px;
+  }
+
+  p {
+    text-align: justify;
+    margin-bottom: 14px;
+    text-indent: 30px;
+    font-size: 16.5px;
+  }
+
+  .no-indent {
+    text-indent: 0;
+  }
+
+  .footer {
+    text-align: center;
+    font-family: 'Cairo', sans-serif;
+    font-size: 12px;
+    color: #aaa;
+    margin-top: 40px;
+    padding-top: 15px;
+    border-top: 1px solid #ddd;
+  }
+
+  .page-number {
+    text-align: center;
+    font-family: 'Cairo', sans-serif;
+    font-size: 13px;
+    color: #999;
+    margin-top: 30px;
+  }
+
+  @media print {
+    body { background: white; }
+    .page {
+      box-shadow: none;
+      margin: 0;
+      padding: 2cm;
+      page-break-after: always;
+    }
+    .cover-page { page-break-after: always; }
+  }
+</style>
+</head>
+<body>
+
+<!-- ===== صفحة الغلاف ===== -->
+<div class="page cover-page">
+
+  <div class="university-header">
+    <div class="university-logo">
+      <svg viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg">
+        <circle cx="50" cy="50" r="45" stroke="#c8a84e" stroke-width="3" fill="none"/>
+        <path d="M50 15 L50 45 M35 30 L65 30 M30 45 L70 45 L70 75 L30 75 Z M40 75 L40 55 L60 55 L60 75" stroke="#c8a84e" stroke-width="2.5" fill="none"/>
+        <path d="M25 80 L75 80" stroke="#c8a84e" stroke-width="3"/>
+      </svg>
+    </div>
+    <div class="university-name-ar">جامعة فيلادلفيا</div>
+    <div class="university-name-en">PHILADELPHIA UNIVERSITY</div>
+    <div class="faculty-name">كلية الآداب والفنون</div>
+  </div>
+
+  <div class="cover-divider"></div>
+
+  <div class="cover-title-label">ملخص قراءة في كتاب</div>
+  <div class="cover-title">النقش البارز التذكاري</div>
+  <div class="cover-subtitle">في الفن الروماني</div>
+
+  <div class="cover-divider"></div>
+
+  <div class="book-info">من كتاب: "الفن الروماني" - الجزء العاشر من موسوعة تاريخ الفن</div>
+  <div class="book-info">تأليف: د. ثروت عكاشة</div>
+
+  <div class="student-info-box">
+    <table>
+      <tr>
+        <td>اسم الطالبة:</td>
+        <td>حلا مقبل</td>
+      </tr>
+      <tr>
+        <td>الرقم الجامعي:</td>
+        <td>202320585</td>
+      </tr>
+      <tr>
+        <td>المادة:</td>
+        <td>تاريخ الفن</td>
+      </tr>
+    </table>
+  </div>
+
+  <div class="cover-year">الفصل الدراسي الثاني 2025 / 2026</div>
+
+</div>
+
+<!-- ===== الصفحة الثانية: بداية الملخص ===== -->
+<div class="page">
+  <div class="content-header">
+    <div class="content-header-right">جامعة فيلادلفيا | ملخص قراءة</div>
+    <div class="content-header-left">حلا مقبل - 202320585</div>
+  </div>
+
+  <h1>ملخص: النقش البارز التذكاري في الفن الروماني</h1>
+
+  <p>
+    لما بدأت أقرأ الفصل المتعلق بالنقش البارز التذكاري من كتاب د. ثروت عكاشة، كان أول شي لفت انتباهي إنو الرومان ما كانوا يتعاملوا مع النحت البارز على إنو مجرد زخرفة. كان عندهم هدف واضح: يوثقوا أحداث حقيقية صارت، انتصارات عسكرية ومواكب دينية واحتفالات رسمية. يعني بالمختصر، النقش البارز عندهم كان أقرب لصحيفة بصرية منقوشة على الحجر.
+  </p>
+
+  <p>
+    والفرق بينهم وبين اليونان واضح في هالنقطة. اليونانيون كانوا يميلوا أكثر لتصوير مشاهد أسطورية وملاحم الآلهة والأبطال الخياليين. الرومان بالمقابل أخذوا هالتقنية ووظفوها لتسجيل التاريخ الفعلي. يعني بدل ما يحكوا عن هرقل وهو يقاتل، كانوا ينحتوا الإمبراطور وهو يقود جيشه في معركة حقيقية، بتفاصيل دقيقة عن الأسلحة والدروع وحتى ملامح الجنود.
+  </p>
+
+  <h2>مذبح السلام الأوغسطي (آرا باتشيس)</h2>
+
+  <p>
+    من أهم الأمثلة اللي ذكرها عكاشة هو مذبح السلام الأوغسطي، اللي بناه مجلس الشيوخ الروماني سنة 13 قبل الميلاد احتفالاً برجوع الإمبراطور أوغسطس من حملاته في إسبانيا وغاليا. المذبح هاد مش مجرد قطعة نحت، هو عمل فني كامل جدرانه مغطاة بنقوش بارزة من كل الجوانب.
+  </p>
+
+  <p>
+    اللي أثر فيني بهالمذبح إنك لما تشوف النقوش تحس إنك قاعد تتفرج على مشهد حي. في موكب ديني منحوت على الجدران فيه أوغسطس وعيلته وكهنة ومسؤولين، وكل واحد منهم عنده ملامح مميزة وتعابير مختلفة. حتى الأطفال منحوتين وهم ماسكين بأيدي أهلهم أو ملتفتين لشي ثاني. هالتفاصيل الصغيرة هي اللي بتخلي الشغل يبين إنو روماني مش يوناني، لأنو اليونان ما كانوا يهتموا بهالمستوى من الواقعية في تصوير الأشخاص العاديين.
+  </p>
+
+  <p>
+    وفي على الجدران الخارجية زخارف نباتية، أغصان وأوراق أكانثس وفواكه، منحوتة بشكل دقيق. عكاشة ذكر إنو هالزخارف ما كانت بس للجمال، كانت ترمز للخصوبة والازدهار اللي المفروض يجيبه السلام اللي حققه أوغسطس.
+  </p>
+
+  <h2>عمود تراجان</h2>
+
+  <p>
+    أما الشغلة اللي فعلاً فاجأتني بالكتاب فهي عمود تراجان. العمود هاد ارتفاعه حوالي 30 متر وبني سنة 113 ميلادي، وعليه شريط نحتي حلزوني بيلف من تحت لفوق بطول يوصل لـ200 متر لو فردناه. الشريط هاد يحكي قصة حروب تراجان ضد الداقيين (في رومانيا الحالية) بتسلسل زمني من البداية للنهاية.
+  </p>
+
+  <p>
+    فيه بالنقوش أكثر من 2500 شخصية منحوتة. مشاهد بناء جسور، عبور أنهار، معارك، خطابات الإمبراطور لجنوده، وحتى مشاهد الجنود وهم يقطعوا أشجار ويبنوا تحصينات. يعني مش بس المعارك، حتى التفاصيل اللوجستية للحرب موجودة. وهاد الشي بيدل على إنو الهدف ما كان بس تمجيد تراجان، كان كمان توثيق كل مراحل الحملة العسكرية.
+  </p>
+
+  <p>
+    الملفت إنو كل ما طلعت بالعمود لفوق، حجم الأشكال بيكبر شوي. عكاشة فسّر هالشي إنو الفنان كان واعي إنو المشاهد اللي فوق بعيدة عن عين الناظر، فكبّرها حتى تبقى واضحة من تحت. هاي لمسة ذكية بتدل على فهم الرومان للمنظور البصري حتى بالنحت.
+  </p>
+
+</div>
+
+<!-- ===== الصفحة الثالثة ===== -->
+<div class="page">
+  <div class="content-header">
+    <div class="content-header-right">جامعة فيلادلفيا | ملخص قراءة</div>
+    <div class="content-header-left">حلا مقبل - 202320585</div>
+  </div>
+
+  <h2>أقواس النصر</h2>
+
+  <p>
+    الرومان كمان استخدموا النقش البارز على أقواس النصر. قوس تيتوس مثلاً، اللي بُني بعد ما الرومان دمروا القدس سنة 70 ميلادي، عليه نقوش بتصور الجنود الرومان وهم شايلين غنائم من المعبد، منها الشمعدان السباعي (المينوراه). المشهد هاد منحوت بطريقة تحس فيها بالعمق، الأشكال اللي بالمقدمة بارزة أكثر واللي بالخلف أقل بروزاً، وهالشي بيعطي إحساس بالفراغ الثلاثي الأبعاد.
+  </p>
+
+  <p>
+    وفي كمان قوس قسطنطين اللي بناه سنة 315 ميلادي. عكاشة لاحظ شي مثير للاهتمام: قسطنطين ما اكتفى بنقوش جديدة، أخذ نقوش بارزة من آثار أباطرة سبقوه مثل تراجان وهادريان وماركوس أوريليوس وركّبها على قوسه. يعني عملياً "سرق" أعمال فنية من آثار قديمة وأعاد استخدامها. وهالشي بيخلينا نقارن بين أسلوب النحت بفترات مختلفة على نفس القوس، والفرق واضح. النقوش القديمة المأخوذة من عصر تراجان فيها واقعية ونسب تشريحية دقيقة، بينما النقوش الجديدة اللي عُملت بزمن قسطنطين فيها تسطيح أكثر والأشكال أقصر وأقل تفصيلاً.
+  </p>
+
+  <h2>عمود ماركوس أوريليوس</h2>
+
+  <p>
+    عمود ماركوس أوريليوس بُني على نفس فكرة عمود تراجان بس بعده بحوالي 70 سنة. النقوش عليه بتحكي عن حروب ماركوس أوريليوس ضد القبائل الجرمانية. بس في فرق بالأسلوب: النقوش هون أكثر درامية وعنف. مشاهد المعارك فيها تعبيرات وجه قوية ومبالغ فيها شوي مقارنة بعمود تراجان اللي كان أسلوبه أهدأ وأكثر "تقريرية".
+  </p>
+
+  <p>
+    عكاشة ربط هالتغير بالمزاج العام للإمبراطورية بهديك الفترة. بزمن تراجان كانت روما بأوج قوتها، فالنقوش كانت واثقة وهادئة. بزمن ماركوس أوريليوس الإمبراطورية كانت بدأت تواجه ضغوط من كل الجهات، والقلق هاد انعكس على الأسلوب الفني.
+  </p>
+
+  <h2>تقنيات النحت</h2>
+
+  <p>
+    من الأشياء اللي ما كنت أعرفها قبل ما أقرأ الكتاب إنو الرومان استخدموا درجات مختلفة من البروز بنفس العمل. يعني ممكن تلاقي بنفس اللوحة أشكال بارزة بروز عالي وأشكال ثانية بروزها خفيف، وهالشي بيخلق وهم العمق. كمان كانوا يستخدموا تقنية الحفر العميق حوالين الأشكال الرئيسية عشان تبرز أكثر وتنفصل بصرياً عن الخلفية.
+  </p>
+
+  <p>
+    وبخصوص المواد، الأغلب كان من الرخام، بس بعض النقوش البارزة كانت على الحجر الجيري أو حتى البرونز. عكاشة أشار إنو كثير من النقوش البارزة كانت ملونة بالأصل، يعني مش بيضاء متل ما بنشوفها اليوم. الألوان راحت مع الزمن بس في آثار صبغة لُقيت على بعض القطع.
+  </p>
+
+  <h2>ليش النقش البارز التذكاري مهم؟</h2>
+
+  <p>
+    اللي فهمته من قراءتي لعكاشة إنو النقش البارز التذكاري الروماني مهم لسببين. الأول إنو مصدر تاريخي من الدرجة الأولى. كثير من المعلومات اللي بنعرفها عن الجيش الروماني وأسلحته وتكتيكاته جاية من هالنقوش لأنها مفصّلة لدرجة غريبة. الثاني إنو بيمثل نقلة بتاريخ الفن: الانتقال من الفن المثالي اليوناني للفن الواقعي التوثيقي الروماني. الرومان ما كانوا مهتمين بالجسد المثالي بقد ما كانوا مهتمين إنو يقولوا: "هاد اللي صار فعلاً".
+  </p>
+
+  <p>
+    بالنهاية، الكتاب خلاني أشوف النحت الروماني بعين مختلفة. كنت قبل هيك أفكر إنو الرومان بس نسخوا عن اليونان، بس الحقيقة إنهم طوروا أسلوبهم الخاص بالكامل، خصوصاً بموضوع النقش البارز التذكاري. هاد كان فن خاص فيهم ومحدش قبلهم عمله بهالطريقة.
+  </p>
+
+  <div class="footer">
+    <p>المرجع: عكاشة، ثروت. "الفن الروماني"، الجزء العاشر من موسوعة تاريخ الفن. الهيئة المصرية العامة للكتاب.</p>
+  </div>
+
+  <div class="page-number">- 3 -</div>
+</div>
+
+</body>
+</html>
